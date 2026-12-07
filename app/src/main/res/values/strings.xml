@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Student Grade Calculator</string>
+    <string name="title_screen">Student Grade Calculator</string>
+
+    <string name="student_name">Student Name</string>
+    <string name="hint_student_name">Enter student name</string>
+    <string name="initial_result">Total Marks: --\nAverage Marks: --\nGrade: --</string>
+
+    <string name="subject_mathematics">Mathematics</string>
+    <string name="subject_english">English</string>
+    <string name="subject_science">Science</string>
+    <string name="hint_marks">Enter marks</string>
+
+    <string name="error_invalid_marks">Enter valid marks</string>
+    <string name="error_marks_range">Marks must be 0 to 100</string>
+    <string name="error_student_name">Student name is required</string>
+
+    <string name="btn_text">CALCULATE</string>
+
+    <!--
+        %1$s	First argument, formatted as a string
+        %1$d	First argument, formatted as an integer
+        %1$.2f	First argument, formatted as a decimal with two places
+    -->
+    <string name="result_student">Student: %1$s</string>
+    <string name="result_total">Total Marks: %1$d</string>
+    <string name="result_average">Average Marks: %1$.2f</string>
+    <string name="result_grade">Grade: %1$s</string>
+</resources>
