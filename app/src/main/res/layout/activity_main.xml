@@ -20,6 +20,7 @@
             android:textSize="24sp" />
 
         <TextView
+            android:labelFor="@id/etStudentName"
             android:layout_marginTop="20dp"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
